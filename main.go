@@ -1,3 +1,4 @@
+// ducktape downloads a tarball and extracts it with no external deps
 package main
 
 import (
@@ -51,6 +52,7 @@ func getTmpFile(extension string) (string, error) {
 	if err != nil {
 		return "", err
 	}
+	//revive:disable-next-line:unhandled-error
 	file.Close()
 	return file.Name(), nil
 }
